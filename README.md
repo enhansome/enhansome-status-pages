@@ -27,17 +27,17 @@ Awesome list of status pages opensource software, online services, and public st
 
 ## Opensource
 
-* [Uptime-Kuma](https://github.com/louislam/uptime-kuma) ⭐ 95,052 | 🐛 872 | 🌐 JavaScript | 📅 2026-11-30 - A self-hosted monitoring tool like "Uptime Robot".
-* [Upptime](https://github.com/upptime/upptime) ⭐ 17,218 | 🐛 64 | 🌐 Markdown | 📅 2026-11-30 - monitor and status page powered by GitHub
-* [Cachet](https://cachethq.io/) - Laravel based status page system for everyone. [3.x coming soon](https://github.com/cachethq/cachet/discussions/4342) ⭐ 15,275 | 🐛 9 | 🌐 PHP | 📅 2026-11-30.
-* [Gatus](https://github.com/TwinProduction/gatus) ⭐ 12,992 | 🐛 454 | 🌐 Go | 📅 2026-11-23 - Automated service health dashboard
-* [Checkmate](https://github.com/bluewave-labs/Checkmate) ⭐ 11,142 | 🐛 119 | 🌐 TypeScript | 📅 2026-11-30 (previously "BlueWave Uptime") - Checkmate is an open-source, self-hosted monitoring tool built with React.js, Node.js, and MongoDB, designed to track server uptime, response times, and incidents in real-time, featuring a modern UI. Additionally, Checkmate supports E-mail, Webhook, Discord and Slack notifications and has a multi-language frontend.
-* [HertzBeat](https://github.com/dromara/hertzbeat) ⭐ 7,481 | 🐛 259 | 🌐 Java | 📅 2026-11-25 - An open source, real-time monitoring system with agentless, cluster, prometheus-compatible, custom and status page.
-* [UptimeFlare](https://github.com/lyc8503/UptimeFlare) ⭐ 3,966 | 🐛 34 | 🌐 TypeScript | 📅 2026-10-21 - Another monitoring & status page completely powered by Cloudflare Workers & Pages.
+* [Uptime-Kuma](https://github.com/louislam/uptime-kuma) ⭐ 95,106 | 🐛 878 | 🌐 JavaScript | 📅 2026-12-02 - A self-hosted monitoring tool like "Uptime Robot".
+* [Upptime](https://github.com/upptime/upptime) ⭐ 17,220 | 🐛 64 | 🌐 Markdown | 📅 2026-12-01 - monitor and status page powered by GitHub
+* [Cachet](https://cachethq.io/) - Laravel based status page system for everyone. [3.x coming soon](https://github.com/cachethq/cachet/discussions/4342) ⭐ 15,276 | 🐛 9 | 🌐 PHP | 📅 2026-11-30.
+* [Gatus](https://github.com/TwinProduction/gatus) ⭐ 13,010 | 🐛 456 | 🌐 Go | 📅 2026-11-30 - Automated service health dashboard
+* [Checkmate](https://github.com/bluewave-labs/Checkmate) ⭐ 11,149 | 🐛 117 | 🌐 TypeScript | 📅 2026-12-01 (previously "BlueWave Uptime") - Checkmate is an open-source, self-hosted monitoring tool built with React.js, Node.js, and MongoDB, designed to track server uptime, response times, and incidents in real-time, featuring a modern UI. Additionally, Checkmate supports E-mail, Webhook, Discord and Slack notifications and has a multi-language frontend.
+* [HertzBeat](https://github.com/dromara/hertzbeat) ⭐ 7,482 | 🐛 262 | 🌐 Java | 📅 2026-11-25 - An open source, real-time monitoring system with agentless, cluster, prometheus-compatible, custom and status page.
+* [UptimeFlare](https://github.com/lyc8503/UptimeFlare) ⭐ 3,968 | 🐛 36 | 🌐 TypeScript | 📅 2026-10-21 - Another monitoring & status page completely powered by Cloudflare Workers & Pages.
 * ~~[Corestats](https://github.com/jayfk/statuspage) ⭐ 3,868 | 🐛 37 | 🌐 Python | 📅 2022-11-15~~ - *(Discontinued / Un-Supported)*
 * [cState](https://github.com/cstate/cstate) ⭐ 2,907 | 🐛 7 | 🌐 HTML | 📅 2026-10-17 - Simple, dev friendly, and free to host (Netlify & GitHub Pages)
 * [Workers Status Page](https://github.com/eidam/cf-workers-status-page) ⭐ 2,813 | 🐛 46 | 🌐 JavaScript | 📅 2024-08-21 - Cloudflare Workers (completely on the edge) powered monitoring & status page.
-* [statping-ng](https://github.com/statping-ng/statping-ng) ⭐ 1,994 | 🐛 195 | 🌐 Go | 📅 2025-06-04 - Actively maintained fork of [statping/statping](https://github.com/statping/statping) ⭐ 7,292 | 🐛 48 | 🌐 Vue | 📅 2024-07-05
+* [statping-ng](https://github.com/statping-ng/statping-ng) ⭐ 1,995 | 🐛 195 | 🌐 Go | 📅 2025-06-04 - Actively maintained fork of [statping/statping](https://github.com/statping/statping) ⭐ 7,292 | 🐛 48 | 🌐 Vue | 📅 2024-07-05
 * [ciao](https://github.com/brotandgames/ciao) ⭐ 1,981 | 🐛 1 | 🌐 Ruby | 📅 2026-11-09 - checks HTTP(S) URL endpoints for a HTTP status code (or errors on the lower TCP stack) and sends a notification on status change via E-Mail or Webhooks.
 * [Vigil](https://github.com/valeriansaliou/vigil) ⭐ 1,951 | 🐛 44 | 🌐 Rust | 📅 2026-10-10 - Microservices Status Page. Monitors a distributed infrastructure and sends alerts (Slack, SMS, etc.).
 * [StatusOK](https://github.com/sanathp/statusok) ⭐ 1,638 | 🐛 35 | 🌐 Go | 📅 2021-08-11
@@ -48,7 +48,7 @@ Awesome list of status pages opensource software, online services, and public st
 * [health\_check](https://github.com/ianheggie/health_check) ⭐ 480 | 🐛 35 | 🌐 Shell | 📅 2024-05-14 - Simple health check of Rails app for use with uptime checking sites like newrelic and pingdom
 * [Issue Status](https://github.com/tadhglewis/issue-status) ⭐ 429 | 🐛 18 | 🌐 TypeScript | 📅 2026-05-24 - Simple, modern and flexible status page
 * [Server-Status](https://github.com/Pryx/server-status) ⚠️ Archived
-* [Fettle](https://github.com/mehatab/fettle) ⭐ 281 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-30 - An open-source, GitHub-powered status page project utilizing GitHub Pages, Actions, and Issues for real-time updates and incident management.
+* [Fettle](https://github.com/mehatab/fettle) ⭐ 281 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-01 - An open-source, GitHub-powered status page project utilizing GitHub Pages, Actions, and Issues for real-time updates and incident management.
 * [dish](https://github.com/savla-dev/savla-dish) ⭐ 279 | 🐛 1 | 🌐 Go | 📅 2026-06-04 - Simple and fast socket checker written in Go, can be integrated with a Telegram bot
 * [Kardio](https://github.com/tmobile/kardio) ⭐ 234 | 🐛 10 | 🌐 Java | 📅 2024-02-05 - Simple Health Status Tool with Rich UI for Services deployed on Kubernetes and other platforms.
 * [health-monitor-rails](https://github.com/lbeder/health-monitor-rails) ⭐ 219 | 🐛 4 | 🌐 Ruby | 📅 2025-04-27 - A Rails plugin which provides a health checking and monitoring API of various services and application aspects
@@ -60,7 +60,7 @@ Awesome list of status pages opensource software, online services, and public st
 * ~~[Status-Page](https://github.com/Status-Page/Status-Page) ⚠️ Archived~~ *(Discontinued)*
 * [aPulse](https://github.com/ybouane/aPulse) ⭐ 64 | 🐛 0 | 🌐 JavaScript | 📅 2026-01-24 - A One-File Nodejs Server Status Monitoring Tool.
 * [django-statusboard](https://github.com/edigiacomo/django-statusboard/) ⭐ 54 | 🐛 4 | 🌐 Python | 📅 2026-11-13 - Django status page application with browser and REST interface.
-* [AIWatch](https://github.com/bentleypark/aiwatch) ⭐ 32 | 🐛 49 | 🌐 TypeScript | 📅 2026-11-30 - Open-source dashboard for monitoring third-party AI services (31 services including Claude, OpenAI, Gemini, Mistral, Groq) with reliability scoring, incident analysis, and Discord/Slack alerts. Built on Cloudflare Workers + KV. Live demo at <https://ai-watch.dev>. AGPL-3.0.
+* [AIWatch](https://github.com/bentleypark/aiwatch) ⭐ 32 | 🐛 47 | 🌐 TypeScript | 📅 2026-12-02 - Open-source dashboard for monitoring third-party AI services (31 services including Claude, OpenAI, Gemini, Mistral, Groq) with reliability scoring, incident analysis, and Discord/Slack alerts. Built on Cloudflare Workers + KV. Live demo at <https://ai-watch.dev>. AGPL-3.0.
 * [GitHub Status Page](https://github.com/Bullrich/Status-Page) ⭐ 31 | 🐛 5 | 🌐 TypeScript | 📅 2024-08-07 - GitHub powered status page utilizing GitHub Actions to fetch metrics, issues to generate report incidents and GitHub pages for hosting.
 * [Pagetron](https://github.com/agrrh/pagetron) ⭐ 29 | 🐛 14 | 🌐 Svelte | 📅 2026-04-13 - Status page generator, based on Prometheus, designed to be deployed to Kubernetes clusters
 * [MOSSboard](https://github.com/lanbugs/mossboard) ⭐ 5 | 🐛 5 | 🌐 Vue | 📅 2026-04-17 - MOSSBoard is a self-hosted, Docker-based status page that monitors and displays the operational state of your services, built with python and vuejs.
@@ -80,7 +80,7 @@ Awesome list of status pages opensource software, online services, and public st
 * [Kener](https://kener.ing/) - A SvelteKit + Node.js status page with incident management.
 * [YASP](https://yasp.io) - Yet Another Status Page based on Next.JS and Payload CMS. SMTP and Twilio integrations. One-click hostable on Vercel.
 
-- [KubeStellar Console](https://github.com/kubestellar/console) ⭐ 155 | 🐛 116 | 🌐 TypeScript | 📅 2026-11-30 — Multi-cluster Kubernetes management console with built-in cluster health dashboards; provides real-time status monitoring across cloud and edge Kubernetes deployments.
+- [KubeStellar Console](https://github.com/kubestellar/console) ⭐ 155 | 🐛 90 | 🌐 TypeScript | 📅 2026-12-01 — Multi-cluster Kubernetes management console with built-in cluster health dashboards; provides real-time status monitoring across cloud and edge Kubernetes deployments.
 
 ## Services
 
@@ -260,4 +260,4 @@ Awesome list of status pages opensource software, online services, and public st
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
